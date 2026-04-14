@@ -1,0 +1,8 @@
+/node_modules
+/dist
+/.env
+/uploads
+/logs
+/coverage
+/output
+/node_modules
